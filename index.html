@@ -1,0 +1,31 @@
+<div class="app">
+
+  <div class="top-bar">
+    <span id="sectionTitle">Part A</span>
+    <span id="timer">03:00:00</span>
+  </div>
+
+  <div class="question-box">
+    <h3 id="questionText"></h3>
+
+    <div class="options">
+      <label><input type="radio" name="option" value="0"> <span id="opt0"></span></label>
+      <label><input type="radio" name="option" value="1"> <span id="opt1"></span></label>
+      <label><input type="radio" name="option" value="2"> <span id="opt2"></span></label>
+      <label><input type="radio" name="option" value="3"> <span id="opt3"></span></label>
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button onclick="clearResponse()">Clear</button>
+    <button onclick="markReview()">Mark for Review</button>
+    <button onclick="saveAndNext()">Save & Next</button>
+  </div>
+
+  <div class="section-buttons">
+    <button onclick="switchSection('A')">Part A</button>
+    <button onclick="switchSection('B')">Part B</button>
+    <button onclick="switchSection('C')">Part C</button>
+  </div>
+
+</div>
